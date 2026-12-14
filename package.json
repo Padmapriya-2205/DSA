@@ -1,0 +1,19 @@
+{
+  "name": "typescript-problems",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/main.js",
+  "scripts": {
+    "build:watch": "tsc --watch",
+    "run:watch": "nodemon dist/main.js",
+    "dev": "concurrently \"npm run build:watch\" \"npm run run:watch\""
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "concurrently": "^10.1.0",
+    "nodemon": "^3.1.14",
+    "typescript": "^7.0.2"
+  }
+}
