@@ -1,3 +1,3 @@
-import { anagram } from "./anagram";
+import { butterflyPattern } from "./butterflyStarPattern";
 
-console.log(anagram("abc", "abdd"));
+butterflyPattern(5);
