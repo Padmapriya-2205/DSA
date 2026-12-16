@@ -12,6 +12,7 @@ Most of these problems helped me learn:
 - Nested loops
 - `if` and `else` conditions
 - String and character operations
+- Filtering text with regular expressions
 - Number calculations
 - The `%` operator
 - Maps and character counting
@@ -163,6 +164,12 @@ silent
 I remove spaces and use a `Map` to count characters from the first string. Then I compare the characters from the second string and reduce or remove each count.
 
 If the map is empty at the end, both strings are anagrams.
+
+### Counting Vowels and Consonants
+
+I also wrote a function that counts the vowels and consonants in a string. First, I remove anything that is not a letter and convert the remaining letters to lowercase. Then I go through each letter: if it is `a`, `e`, `i`, `o`, or `u`, I count it as a vowel; otherwise, I count it as a consonant.
+
+The function returns both counts in an object. For example, spaces and punctuation are ignored, so only the letters in the input are counted.
 
 ## How to Run
 
